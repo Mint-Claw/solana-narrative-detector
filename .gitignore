@@ -49,6 +49,7 @@ logs/
 *.md
 !README.md
 !NARRATIVE_REPORT.md
+!DEPLOY_INSTRUCTIONS.md
 
 # Cache
 .pytest_cache/
